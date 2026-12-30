@@ -16,7 +16,7 @@ jobs:
     permissions:
       id-token: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: astral-sh/setup-uv@e06108dd0aef18192324c70427afc47652e63a82  # v8.0.0
       - name: Set release version
         run: uv version --frozen "${TAG_NAME#v}"
