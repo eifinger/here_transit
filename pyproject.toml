@@ -25,10 +25,9 @@ classifiers = [
 ]
 dependencies = [
     "aiohttp>=3.9.5",
-    "async-timeout>=4.0.3",
     "yarl>=1.9.4",
 ]
-requires-python = ">= 3.10"
+requires-python = ">= 3.11"
 
 [build-system]
 requires = ["hatchling"]

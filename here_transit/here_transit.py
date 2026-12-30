@@ -11,7 +11,6 @@ from typing import Any
 from collections.abc import MutableMapping
 
 import aiohttp
-import async_timeout
 from yarl import URL
 
 from .exceptions import (
@@ -103,7 +102,7 @@ class HERETransitApi:
             self._close_session = True
 
         try:
-            async with async_timeout.timeout(self.request_timeout):
+            async with asyncio.timeout(self.request_timeout):
                 response = await self._session.request(
                     method,
                     url,
