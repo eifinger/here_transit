@@ -11,7 +11,7 @@ Asynchronous Python client for the HERE Transit V8 API
 ## Installation
 
 ```bash
-pip install here_transit
+uv add here_transit
 ```
 
 ## Usage
@@ -39,4 +39,12 @@ async def main() -> None:
 
 if __name__ == "__main__":
     asyncio.run(main())
+```
+
+## Development
+
+```bash
+uv sync --locked
+uv run prek run --all-files
+uv build
 ```

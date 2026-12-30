@@ -26,7 +26,6 @@ jobs:
           path: ~/.cache/prek
           key: prek-${{ hashFiles('.pre-commit-config.yaml') }}
       - name: Lint
-        run: |
-          uv run prek run --all-files
+        run: uv run --locked prek run --all-files
       - name: Lint GitHub Actions
         uses: eifinger/actionlint-action@v1
